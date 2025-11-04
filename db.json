@@ -1,0 +1,215 @@
+{
+  "movies": [
+    {
+      "id": "1",
+      "title": "Inception",
+      "rating": 8.8,
+      "releaseDate": "2010-07-16",
+      "image": "https://m.media-amazon.com/images/I/81p+xe8cbnL._AC_SL1500_.jpg",
+      "description": "A skilled thief is given a chance at redemption if he can successfully perform inception — planting an idea into someone’s subconscious.",
+      "actors": [
+        "Leonardo DiCaprio",
+        "Joseph Gordon-Levitt",
+        "Elliot Page"
+      ],
+      "director": "Christopher Nolan",
+      "genre": [
+        "Action",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "favourite": false
+    },
+    {
+      "id": "2",
+      "title": "The Dark Knight",
+      "rating": 9,
+      "releaseDate": "2008-07-18",
+      "image": "https://media.themoviedb.org/t/p/w600_and_h900_bestv2/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+      "description": "Batman must accept one of the greatest psychological and physical tests when facing the criminal mastermind known as the Joker.",
+      "actors": [
+        "Christian Bale",
+        "Heath Ledger",
+        "Aaron Eckhart"
+      ],
+      "director": "Christopher Nolan",
+      "genre": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "favourite": false
+    },
+    {
+      "id": "3",
+      "title": "Interstellar",
+      "rating": 8.6,
+      "releaseDate": "2014-11-07",
+      "image": "https://media.themoviedb.org/t/p/w600_and_h900_bestv2/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg",
+      "description": "A team of explorers travels through a wormhole in space in an attempt to ensure humanity’s survival.",
+      "actors": [
+        "Matthew McConaughey",
+        "Anne Hathaway",
+        "Jessica Chastain"
+      ],
+      "director": "Christopher Nolan",
+      "genre": [
+        "Adventure",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "favourite": true
+    },
+    {
+      "id": "4",
+      "title": "The Matrix",
+      "rating": 8.7,
+      "releaseDate": "1999-03-31",
+      "image": "https://m.media-amazon.com/images/I/51vpnbwFHrL._AC_.jpg",
+      "description": "A computer hacker learns the true nature of his reality and his role in the war against its controllers.",
+      "actors": [
+        "Keanu Reeves",
+        "Laurence Fishburne",
+        "Carrie-Anne Moss"
+      ],
+      "director": "The Wachowskis",
+      "genre": [
+        "Action",
+        "Sci-Fi"
+      ],
+      "favourite": true
+    },
+    {
+      "id": "5",
+      "title": "Pulp Fiction",
+      "rating": 8.9,
+      "releaseDate": "1994-10-14",
+      "image": "https://m.media-amazon.com/images/I/71c05lTE03L._AC_SL1024_.jpg",
+      "description": "The lives of two mob hitmen, a boxer, a gangster’s wife, and a pair of diner bandits intertwine in four tales of violence and redemption.",
+      "actors": [
+        "John Travolta",
+        "Uma Thurman",
+        "Samuel L. Jackson"
+      ],
+      "director": "Quentin Tarantino",
+      "genre": [
+        "Crime",
+        "Drama"
+      ],
+      "favourite": true
+    },
+    {
+      "id": "6",
+      "title": "Fight Club",
+      "rating": 8.8,
+      "releaseDate": "1999-10-15",
+      "image": "https://media.themoviedb.org/t/p/w600_and_h900_bestv2/pB8BM7pdSp6B6Ih7QZ4DrQ3PmJK.jpg",
+      "description": "An insomniac office worker and a devil-may-care soapmaker form an underground fight club that evolves into much more.",
+      "actors": [
+        "Brad Pitt",
+        "Edward Norton",
+        "Helena Bonham Carter"
+      ],
+      "director": "David Fincher",
+      "genre": [
+        "Drama"
+      ],
+      "favourite": false
+    },
+    {
+      "id": "7",
+      "title": "Forrest Gump",
+      "rating": 8.8,
+      "releaseDate": "1994-07-06",
+      "image": "https://media.themoviedb.org/t/p/w600_and_h900_bestv2/saHP97rTPS5eLmrLQEcANmKrsFl.jpg",
+      "description": "The presidencies of Kennedy and Johnson, the events of Vietnam, and more, all through the perspective of an Alabama man with a low IQ.",
+      "actors": [
+        "Tom Hanks",
+        "Robin Wright",
+        "Gary Sinise"
+      ],
+      "director": "Robert Zemeckis",
+      "genre": [
+        "Drama",
+        "Romance"
+      ],
+      "favourite": true
+    },
+    {
+      "id": "8",
+      "title": "The Shawshank Redemption",
+      "rating": 9.3,
+      "releaseDate": "1994-09-22",
+      "image": "https://media.themoviedb.org/t/p/w600_and_h900_bestv2/9cqNxx0GxF0bflZmeSMuL5tnGzr.jpg",
+      "description": "Two imprisoned men bond over a number of years, finding solace and eventual redemption through acts of common decency.",
+      "actors": [
+        "Tim Robbins",
+        "Morgan Freeman"
+      ],
+      "director": "Frank Darabont",
+      "genre": [
+        "Drama"
+      ],
+      "favourite": true
+    },
+    {
+      "id": "9",
+      "title": "Avatar",
+      "rating": 7.9,
+      "releaseDate": "2009-12-18",
+      "image": "https://media.themoviedb.org/t/p/w600_and_h900_bestv2/gKY6q7SjCkAU6FqvqWybDYgUKIF.jpg",
+      "description": "A paraplegic Marine dispatched to the moon Pandora becomes torn between following orders and protecting his new home.",
+      "actors": [
+        "Sam Worthington",
+        "Zoe Saldana",
+        "Sigourney Weaver"
+      ],
+      "director": "James Cameron",
+      "genre": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "favourite": false
+    },
+    {
+      "id": "10",
+      "title": "The Lord of the Rings: The Return of the King",
+      "rating": 9,
+      "releaseDate": "2003-12-17",
+      "image": "https://media.themoviedb.org/t/p/w600_and_h900_bestv2/rCzpDGLbOoPwLjy3OAm5NUPOTrC.jpg",
+      "description": "Gandalf and Aragorn lead the World of Men against Sauron’s army to draw his gaze from Frodo and Sam as they approach Mount Doom.",
+      "actors": [
+        "Elijah Wood",
+        "Viggo Mortensen",
+        "Ian McKellen"
+      ],
+      "director": "Peter Jackson",
+      "genre": [
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "favourite": false
+    },
+    {
+      "id": "541e",
+      "title": "The Conjuring: Last Rites ",
+      "rating": 8.6,
+      "releaseDate": "09/04/2025",
+      "image": "https://media.themoviedb.org/t/p/w600_and_h900_bestv2/7JzOmJ1fIU43I3gLHYsY8UzNzjG.jpg",
+      "description": "Paranormal investigators Ed and Lorraine Warren take on one last terrifying case involving mysterious entities they must confront.",
+      "actors": [
+        "Vera Farmiga",
+        "Patrick Wilson",
+        "Mia Tomlinson",
+        "Ben Hardy"
+      ],
+      "director": "Michael Chaves",
+      "genre": [
+        "Horror"
+      ],
+      "favourite": true
+    }
+  ]
+}

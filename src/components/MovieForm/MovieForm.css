@@ -1,0 +1,126 @@
+.movie-form {
+  max-width: 700px;
+  margin: 0 auto;
+  display: grid;
+  gap: 12px;
+  padding: 16px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.movie-form h2 {
+  margin-bottom: 4px;
+  font-size: 20px;
+  text-align: center;
+}
+
+.movie-form input,
+.movie-form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.movie-form input:focus,
+.movie-form textarea:focus {
+  border-color: #0077ff;
+  box-shadow: 0 0 0 2px rgba(0, 119, 255, 0.2);
+  outline: none;
+}
+
+.movie-form textarea {
+  resize: vertical;
+}
+
+.movie-form__favourite {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.movie-form__favourite input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #0077ff;
+  cursor: pointer;
+}
+
+.movie-form__buttons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.movie-form__buttons button {
+  padding: 10px 18px;
+  font-size: 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.movie-form__buttons button[type="submit"] {
+  background: #0077ff;
+  color: white;
+}
+
+.movie-form__buttons button[type="submit"]:hover {
+  background: #005ed1;
+}
+
+.movie-form__buttons button[type="button"] {
+  background: #eee;
+}
+
+.movie-form__buttons button[type="button"]:hover {
+  background: #ddd;
+}
+
+@media (max-width: 639px) {
+  .movie-form {
+    padding: 12px;
+  }
+
+  .movie-form h2 {
+    font-size: 18px;
+  }
+
+  .movie-form__buttons {
+    flex-direction: column;
+  }
+
+  .movie-form__buttons button {
+    width: 100%;
+  }
+}
+
+@media (min-width: 640px) {
+  .movie-form {
+    padding: 24px;
+  }
+
+  .movie-form input,
+  .movie-form textarea {
+    font-size: 16px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .movie-form {
+    max-width: 800px;
+    padding: 32px;
+  }
+
+  .movie-form h2 {
+    font-size: 22px;
+  }
+}

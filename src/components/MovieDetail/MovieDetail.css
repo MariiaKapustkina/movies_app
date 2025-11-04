@@ -1,0 +1,130 @@
+.movie-detail {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 24px;
+  align-items: start;
+  padding: 24px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.movie-detail__image {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.movie-detail__info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.movie-detail__title {
+  font-size: 28px;
+  margin: 0;
+}
+
+.movie-detail__meta {
+  font-size: 15px;
+  color: #444;
+}
+
+.movie-detail__meta strong {
+  color: #000;
+}
+
+.movie-detail__description {
+  margin-top: 12px;
+  line-height: 1.5;
+  color: #333;
+}
+
+.movie-detail__buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.movie-detail__buttons button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.movie-detail__buttons button:first-child {
+  background: #0077ff;
+  color: white;
+}
+
+.movie-detail__buttons button:first-child:hover {
+  background: #005ed1;
+}
+
+.movie-detail__buttons button:last-child {
+  background: #eee;
+}
+
+.movie-detail__buttons button:last-child:hover {
+  background: #ddd;
+}
+
+.movie-detail__buttons button:active {
+  transform: scale(0.97);
+}
+
+@media (max-width: 639px) {
+  .movie-detail {
+    grid-template-columns: 1fr;
+    padding: 16px;
+    gap: 16px;
+  }
+
+  .movie-detail__title {
+    font-size: 22px;
+    text-align: center;
+  }
+
+  .movie-detail__image {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+  }
+
+  .movie-detail__buttons {
+    flex-direction: column;
+  }
+
+  .movie-detail__buttons button {
+    width: 100%;
+  }
+}
+
+@media (min-width: 640px) and (max-width: 1199px) {
+  .movie-detail {
+    grid-template-columns: 250px 1fr;
+    padding: 20px;
+  }
+
+  .movie-detail__title {
+    font-size: 24px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .movie-detail {
+    grid-template-columns: 320px 1fr;
+  }
+
+  .movie-detail__title {
+    font-size: 30px;
+  }
+}

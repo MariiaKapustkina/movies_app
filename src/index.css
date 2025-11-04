@@ -1,0 +1,19 @@
+* { 
+  box-sizing: border-box; 
+}
+
+body { 
+  font-family: Inter, system-ui, Arial; 
+  margin:0; 
+  background:#f8f9fb; 
+  color:#111;
+}
+
+input, textarea, button { 
+  padding:8px; 
+  font-size:14px; 
+}
+
+button { 
+  cursor:pointer; 
+}
